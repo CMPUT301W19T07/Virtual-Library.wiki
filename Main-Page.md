@@ -1,7 +1,5 @@
 # Welcome to the Virtual-Library wiki!
 
-***
-
 ## Team Members
 * Imtiaz Raqib    -    imtiazraqib
 * Ronghui Shao    -    ronghui1
