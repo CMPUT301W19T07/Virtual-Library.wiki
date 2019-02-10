@@ -1,4 +1,4 @@
-_**Provided below are given user stories. They are accompanied by a rationale which is presented through collaboration within our team**_
+_**Provided below are given user stories. They are accompanied by a rationale which is presented through collaboration within our team.**_
 
 ***
 * **[Books](#books)**
@@ -6,10 +6,11 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 * **[Searching](#searching)**
 * **[Requesting](#requesting)**
 * **[Accepting](#accepting)**
-* **Borrowing**
-* **Returning**
-* **Location**
-* **The WOW Factor**
+* **[Borrowing](#borrowing)**
+* **[Returning](#returning)**
+* **[Location](#location)**
+* **[Photographs](#photos)**
+* **[The WOW Factor](#wow)**
 
 ***
 
@@ -59,11 +60,50 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 
 |<a id="accepting"></a>[Accepting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#accepting) |User Stories and the Rationale|
 | --- | --- |
-|**US _number_**|User Story goes here|
+|**US 05.01.01**|As an owner, I want to accept a request on one of my books. (Any other requests are declined.)|
 |_Rationale_|_Rationale goes here_|
-|**US _number_**|User Story goes here|
+|**US 05.02.01**|As an owner, I want to decline a request on one of my books.|
 |_Rationale_|_Rationale goes here_|
-|**US _number_**|User Story goes here|
+|**US 05.03.01**|As a borrower, I want to be notified of an accepted request.|
 |_Rationale_|_Rationale goes here_|
-|**US _number_**|User Story goes here|
+|**US 05.04.01**|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|
+|_Rationale_|_Rationale goes here_|
+
+|<a id="borrowing"></a>[Borrowing](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#borrowing) |User Stories and the Rationale|
+| --- | --- |
+|**US 06.01.01**|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|
+|_Rationale_|_Rationale goes here_|
+|**US 06.02.01**|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|
+|_Rationale_|_Rationale goes here_|
+|**US 06.03.01**|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. |
+|_Rationale_|_Rationale goes here_|
+
+|<a id="returning"></a>[Returning](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#returning) |User Stories and the Rationale|
+| --- | --- |
+|**US 07.01.01**|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
+|_Rationale_|_Rationale goes here_|
+|**US 07.02.01**|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
+|_Rationale_|_Rationale goes here_|
+
+|<a id="photos"></a>[Photographs](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#photos) |User Stories and the Rationale|
+| --- | --- |
+|**US 08.01.01**|As an owner, I want to optionally attach a photograph to a book of mine.|
+|_Rationale_|_Rationale goes here_|
+|**US 08.02.01**|As an owner, I want to delete any attached photograph for a book of mine.|
+|_Rationale_|_Rationale goes here_|
+|**US 08.03.01**|As an owner or borrower, I want to view any attached photograph for a book.|
+|_Rationale_|_Rationale goes here_|
+
+|<a id="location"></a>[Location](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#location) |User Stories and the Rationale|
+| --- | --- |
+|**US 09.01.01**|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.|
+|_Rationale_|_Rationale goes here_|
+|**US 09.02.01**|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|
+|_Rationale_|_Rationale goes here_|
+
+<a id="wow"></a>[The WOW Factor](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#wow) |User Stories and the Rationale|
+| --- | --- |
+|**US 10.01.01**|_User story goes here_|
+|_Rationale_|_Rationale goes here_|
+|**US 10.02.01**|_User story goes here_|
 |_Rationale_|_Rationale goes here_|
