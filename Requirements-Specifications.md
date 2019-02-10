@@ -1,11 +1,11 @@
-_**Provided below are each user stories given. They are accompanied by a rationale which is present through collaboration within our team**_
+_**Provided below are given user stories. They are accompanied by a rationale which is presented through collaboration within our team**_
 
 ***
 * **[Books](#books)**
 * **[User profile](#userprofile)**
 * **[Searching](#searching)**
 * **[Requesting](#requesting)**
-* **Accepting**
+* **[Accepting](#accepting)**
 * **Borrowing**
 * **Returning**
 * **Location**
@@ -55,4 +55,15 @@ _**Provided below are each user stories given. They are accompanied by a rationa
 |**US 04.03.01**|As an owner, I want to be notified of a request.|
 |_Rationale_|_Rationale goes here_|
 |**US 04.04.01**|As an owner, I want to view all the requests on one of my books.|
+|_Rationale_|_Rationale goes here_|
+
+|<a id="accepting"></a>[Accepting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#accepting) |User Stories and the Rationale|
+| --- | --- |
+|**US _number_**|User Story goes here|
+|_Rationale_|_Rationale goes here_|
+|**US _number_**|User Story goes here|
+|_Rationale_|_Rationale goes here_|
+|**US _number_**|User Story goes here|
+|_Rationale_|_Rationale goes here_|
+|**US _number_**|User Story goes here|
 |_Rationale_|_Rationale goes here_|
