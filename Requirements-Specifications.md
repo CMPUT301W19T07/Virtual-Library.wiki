@@ -1,3 +1,3 @@
-**Provided below are each user story given with their rationale, which was discussed and collaborated by our team**
+**Provided below are each user stories given. They are accompanied by a rationale which is present through collaboration within our team**
 
 ***
