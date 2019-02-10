@@ -1,7 +1,7 @@
 _**Provided below are each user stories given. They are accompanied by a rationale which is present through collaboration within our team**_
 
 ***
-* **[Books](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#books)**
+* **[Books](#books)**
 * **[User profile](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#userprofile)**
 * **[Searching](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#searching)**
 * **[Requesting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#requesting)**
@@ -13,7 +13,7 @@ _**Provided below are each user stories given. They are accompanied by a rationa
 
 ***
 
-|[Books](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#books) |User Stories and the Rationale|
+|<a id="books"></a>Books|User Stories and the Rationale|
 | --- | --- |
 |**US 01.01.01**|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).|
 |_Rationale_|_Rationale goes here_|
