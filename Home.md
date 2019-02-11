@@ -14,7 +14,7 @@
 1. [Requirements Specification](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications)
 2. [UI and Storyboard Mockup]()
 3. [Release Planning]()
-4. [Glossary and Information Sources]()
+4. [Glossary and Information Sources](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Glossary-and-Information-Sources)
 ***
 ## Project Part 3
 ## Project Part 4
