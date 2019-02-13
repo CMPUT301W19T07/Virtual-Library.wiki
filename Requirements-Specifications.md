@@ -61,13 +61,13 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="accepting"></a>[Accepting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#accepting) |User Stories and the Rationale|
 | --- | --- |
 |**US 05.01.01**|As an owner, I want to accept a request on one of my books. (Any other requests are declined.)|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|For ease of use, this prevents the owner from needing to manually delete each request one by one while also allowing them to lend out the book.|
 |**US 05.02.01**|As an owner, I want to decline a request on one of my books.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|If for whatever reason the book is unavailable to lend out, the owner can notify the system that they cannot fulfill the request|
 |**US 05.03.01**|As a borrower, I want to be notified of an accepted request.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|For ease of use, we want to notify the borrower of an accept request so that they do not need to manually check every request to see if they are accepted|
 |**US 05.04.01**|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|For ease of use, we want to show the borrower a list of accept requested so that they do not need to manually check every accepted book to collect their information|
 
 |<a id="borrowing"></a>[Borrowing](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#borrowing) |User Stories and the Rationale|
 | --- | --- |
