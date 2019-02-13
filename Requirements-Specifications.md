@@ -72,11 +72,11 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="borrowing"></a>[Borrowing](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#borrowing) |User Stories and the Rationale|
 | --- | --- |
 |**US 06.01.01**|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Enables the system to collect all the information of the borrowed book without the owner needing to manually input it all, in addition as the ISBN code is unique there is no chance the book is mistaken for another|
 |**US 06.02.01**|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Enables the system to collect all the information of the borrowed book without the borrower needing to manually look it up, in addition as the ISBN code is unique there is no chance the book is mistaken for another|
 |**US 06.03.01**|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. |
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|For ease of use, they list shows the borrower who they need to return the book to as well as what the book is about so that they need not manually look up the information. It also enables the borrower to determine which books are not theirs and thus need returned at some point|
 
 |<a id="returning"></a>[Returning](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#returning) |User Stories and the Rationale|
 | --- | --- |
