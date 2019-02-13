@@ -43,9 +43,9 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="searching"></a>[Searching](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#searching) |User Stories and the Rationale|
 | --- | --- |
 |**US 03.01.01**|As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Enables the user to search based on their tastes for certain literature (genre, type of setting, non fiction vs fiction)|
 |**US 03.02.01**|As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|It is not productive to show books they have or are borrowed as they cannot borrow them, thus we should not show them to the user|
 
 |<a id="requesting"></a>[Requesting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#requesting) |User Stories and the Rationale|
 | --- | --- |
