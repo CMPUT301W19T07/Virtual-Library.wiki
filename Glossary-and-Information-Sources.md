@@ -5,11 +5,16 @@ Our mobile application allows owners to record the books they have and loan them
 ## Glossary
 
 _App related terms go here_
-User-
-Book-
-Borrower-
-Owner-
-System-
+System- The application and its inner workings. Used in reference to data storage and information processing.
+
+User- an individual who is using the application
+
+Book- either refers to the physical book itself or the digital information stored in the system to represent it
+
+Borrower- A user who is looking to get a book from someone else or posses a book someone else owns
+
+Owner- A user who has a posses a book they own or has lent out a book they own
+
 
 <br>
 <br>
