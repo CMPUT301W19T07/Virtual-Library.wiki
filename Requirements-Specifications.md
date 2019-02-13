@@ -34,11 +34,11 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="userprofile"></a>[User Profile](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#userprofile)|User Stories and the Rationale|
 | --- | --- |
 |**US 02.01.01**|As an owner or borrower, I want a profile with a unique username and my contact information.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Allows for easy of identification and communication between individuals by enabling information sharing|
 |**US 02.02.01**|As an owner or borrower, I want to edit the contact information in my profile.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Allows a user to keep their personal information up to date so that other users can still contact them without issue of miscommunication|
 |**US 02.03.01**|As an owner or borrower, I want to retrieve and show the profile of a presented username.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Enables the user to quickly grab the information of someone they know or get the information of someone they do not know well, but wish to communicate with|
 
 |<a id="searching"></a>[Searching](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#searching) |User Stories and the Rationale|
 | --- | --- |
