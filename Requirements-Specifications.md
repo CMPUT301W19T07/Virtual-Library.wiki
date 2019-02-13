@@ -50,13 +50,13 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="requesting"></a>[Requesting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#requesting) |User Stories and the Rationale|
 | --- | --- |
 |**US 04.01.01**|As a borrower, I want to request a book that is not currently accepted or borrowed.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|It is not productive to let them request books they have or are borrowed as they cannot borrow them, thus we should not let the user request them|
 |**US 04.02.01**|As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|This enables the user to figure out what books they want and which ones they currently still do not have|
 |**US 04.03.01**|As an owner, I want to be notified of a request.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Enables ease of use as the user will not have to constantly check their books to see if they have any requests|
 |**US 04.04.01**|As an owner, I want to view all the requests on one of my books.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|This enables the user to select which borrower they want to give the book to rather than just picking one at random|
 
 |<a id="accepting"></a>[Accepting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#accepting) |User Stories and the Rationale|
 | --- | --- |
