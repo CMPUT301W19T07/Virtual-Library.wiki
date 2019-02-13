@@ -88,18 +88,18 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="photos"></a>[Photographs](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#photos) |User Stories and the Rationale|
 | --- | --- |
 |**US 08.01.01**|As an owner, I want to optionally attach a photograph to a book of mine.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|This enables the owner and borrower to easily identify the book by looking at them|
 |**US 08.02.01**|As an owner, I want to delete any attached photograph for a book of mine.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|Enables the user to remove a misleading image or remove it if it is of bad quality|
 |**US 08.03.01**|As an owner or borrower, I want to view any attached photograph for a book.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|A book's cover often provides insight into its content thus enabling the owner and borrower to gain a better understanding of its contents|
 
 |<a id="location"></a>[Location](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#location) |User Stories and the Rationale|
 | --- | --- |
 |**US 09.01.01**|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|This enables the owner to easily signify to the borrower where they should meet up to exchange books without the need for a lengthy conversation.|
 |**US 09.02.01**|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|This enables the borrower to easily learn where they should meet up to exchange books without the need for a lengthy conversation.|
 
 <a id="wow"></a>[The WOW Factor](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#wow) |User Stories and the Rationale|
 | --- | --- |
