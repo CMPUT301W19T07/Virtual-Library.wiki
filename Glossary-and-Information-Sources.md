@@ -5,6 +5,11 @@ Our mobile application allows owners to record the books they have and loan them
 ## Glossary
 
 _App related terms go here_
+User-
+Book-
+Borrower-
+Owner-
+System-
 
 <br>
 <br>
