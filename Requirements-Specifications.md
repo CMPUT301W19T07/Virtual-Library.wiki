@@ -81,9 +81,9 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="returning"></a>[Returning](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#returning) |User Stories and the Rationale|
 | --- | --- |
 |**US 07.01.01**|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|As the ISBN code is unique there is no chance the book is mistaken for another, in addition it prevents the borrower from needing to manually enter the information as the system can handle it based off of the ISBN code, thus making returning books easy and quick|
 |**US 07.02.01**|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
-|_Rationale_|_Rationale goes here_|
+|_Rationale_|As the ISBN code is unique there is no chance the book is mistaken for another, it is also easy for the owner to scan the code rather than manually alter it status thus allowing for a fast and easy update of the book's status|
 
 |<a id="photos"></a>[Photographs](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#photos) |User Stories and the Rationale|
 | --- | --- |
