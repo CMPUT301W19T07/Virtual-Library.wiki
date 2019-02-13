@@ -5,11 +5,14 @@ Our mobile application allows owners to record the books they have and loan them
 ## Glossary
 
 _App related terms go here_
+
 System- The application and its inner workings. Used in reference to data storage and information processing.
 
 User- an individual who is using the application
 
 Book- either refers to the physical book itself or the digital information stored in the system to represent it
+
+ISBN code- A unique 13 digit that is used to identify a specific edition of a book(but not reprints) used around the world.  
 
 Borrower- A user who is looking to get a book from someone else or posses a book someone else owns
 
