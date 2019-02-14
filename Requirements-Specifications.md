@@ -17,7 +17,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |<a id="books"></a>[Books](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#books)|User Stories and the Rationale|
 | --- | --- |
 |**US 01.01.01**|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).|
-|_Rationale_|These are the real world indicators of a book and as such would help the user get accustom to the digital interface in addition to enabling searching|
+|_Rationale_|_These are the real world indicators of a book and as such would help the user get accustom to the digital interface in addition to enabling searching_|
 |**US 01.02.01**|As an owner, I want the book description by scanning it off the book (at least the ISBN).|
 |_Rationale_|Allows for a word for word transcription of the books description, so the information found in the real world copy is persevered in the digital space|
 |**US 01.03.01**|As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.|
