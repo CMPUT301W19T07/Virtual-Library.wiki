@@ -10,7 +10,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 * **[Returning](#returning)**
 * **[Location](#location)**
 * **[Photographs](#photos)**
-* **[The WOW Factor](#wow)**
+* **[Reviews](#wow)**
 
 ***
 
@@ -101,9 +101,9 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |**US 09.02.01**|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|
 |_Rationale_|_This enables the borrower to easily learn where they should meet up to exchange books without the need for a lengthy conversation._|
 
-<a id="wow"></a>[The WOW Factor](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#wow) |User Stories and the Rationale|
+<a id="wow"></a>[Built in reviews (aka The WOW Factor)](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#wow) |User Stories and the Rationale|
 | --- | --- |
-|**US 10.01.01**|_User story goes here_|
-|_Rationale_|_Rationale goes here_|
-|**US 10.02.01**|_User story goes here_|
-|_Rationale_|_Rationale goes here_|
+|**US 10.01.01**|As a borrower, I want to be able to leave a comment and rating on the book I borrowed|
+|_Rationale_|_This allows the user to share their opinions about the book they read_|
+|**US 10.02.01**|_As an owner, I want to be able to see the list of reviews on my book_|
+|_Rationale_|_This enables the owner to determine if this is a book that people want to borrow and is worth keeping up_|
