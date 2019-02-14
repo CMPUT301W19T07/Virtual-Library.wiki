@@ -19,87 +19,87 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |**US 01.01.01**|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).|
 |_Rationale_|_These are the real world indicators of a book and as such would help the user get accustom to the digital interface in addition to enabling searching_|
 |**US 01.02.01**|As an owner, I want the book description by scanning it off the book (at least the ISBN).|
-|_Rationale_|Allows for a word for word transcription of the books description, so the information found in the real world copy is persevered in the digital space|
+|_Rationale_|_Allows for a word for word transcription of the books description, so the information found in the real world copy is persevered in the digital space_|
 |**US 01.03.01**|As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.|
-|_Rationale_|As the app is based around borrowing books, it is important to give the user feedback so they know if a book is available or wants to be borrowed|
+|_Rationale_|_As the app is based around borrowing books, it is important to give the user feedback so they know if a book is available or wants to be borrowed_|
 |**US 01.04.01**|As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.|
-|_Rationale_|Allows the user to track their books without needing to manually look a them and thus saves them time|
+|_Rationale_|_Allows the user to track their books without needing to manually look a them and thus saves them time_|
 |**US 01.05.01**|As an owner, I want to view a list of all my books, filtered by status.|
-|_Rationale_|Allows the user to quickly and efficiently figure out where each book is|
+|_Rationale_|_Allows the user to quickly and efficiently figure out where each book is_|
 |**US 01.06.01**|As an owner, I want to view and edit a book description in my books.|
-|_Rationale_|Grants the user insight into the book's content, in addition to fixing it if error are present or if the description is mislead|
+|_Rationale_|_Grants the user insight into the book's content, in addition to fixing it if error are present or if the description is mislead_|
 |**US 01.07.01**|As an owner, I want to delete a book in my books.|
-|_Rationale_|Allows the user to keep a book they want to no longer lend out without worry of getting requests|
+|_Rationale_|_Allows the user to keep a book they want to no longer lend out without worry of getting requests_|
 
 |<a id="userprofile"></a>[User Profile](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#userprofile)|User Stories and the Rationale|
 | --- | --- |
 |**US 02.01.01**|As an owner or borrower, I want a profile with a unique username and my contact information.|
-|_Rationale_|Allows for easy of identification and communication between individuals by enabling information sharing|
+|_Rationale_|_Allows for easy of identification and communication between individuals by enabling information sharing_|
 |**US 02.02.01**|As an owner or borrower, I want to edit the contact information in my profile.|
-|_Rationale_|Allows a user to keep their personal information up to date so that other users can still contact them without issue of miscommunication|
+|_Rationale_|_Allows a user to keep their personal information up to date so that other users can still contact them without issue of miscommunication_|
 |**US 02.03.01**|As an owner or borrower, I want to retrieve and show the profile of a presented username.|
-|_Rationale_|Enables the user to quickly grab the information of someone they know or get the information of someone they do not know well, but wish to communicate with|
+|_Rationale_|_Enables the user to quickly grab the information of someone they know or get the information of someone they do not know well, but wish to communicate with_|
 
 |<a id="searching"></a>[Searching](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#searching) |User Stories and the Rationale|
 | --- | --- |
 |**US 03.01.01**|As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.|
-|_Rationale_|Enables the user to search based on their tastes for certain literature (genre, type of setting, non fiction vs fiction)|
+|_Rationale_|_Enables the user to search based on their tastes for certain literature (genre, type of setting, non fiction vs fiction)_|
 |**US 03.02.01**|As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.|
-|_Rationale_|It is not productive to show books they have or are borrowed as they cannot borrow them, thus we should not show them to the user|
+|_Rationale_|_It is not productive to show books they have or are borrowed as they cannot borrow them, thus we should not show them to the user_|
 
 |<a id="requesting"></a>[Requesting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#requesting) |User Stories and the Rationale|
 | --- | --- |
 |**US 04.01.01**|As a borrower, I want to request a book that is not currently accepted or borrowed.|
-|_Rationale_|It is not productive to let them request books they have or are borrowed as they cannot borrow them, thus we should not let the user request them|
+|_Rationale_|_It is not productive to let them request books they have or are borrowed as they cannot borrow them, thus we should not let the user request them_|
 |**US 04.02.01**|As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.|
-|_Rationale_|This enables the user to figure out what books they want and which ones they currently still do not have|
+|_Rationale_|_This enables the user to figure out what books they want and which ones they currently still do not have_|
 |**US 04.03.01**|As an owner, I want to be notified of a request.|
-|_Rationale_|Enables ease of use as the user will not have to constantly check their books to see if they have any requests|
+|_Rationale_|_Enables ease of use as the user will not have to constantly check their books to see if they have any requests_|
 |**US 04.04.01**|As an owner, I want to view all the requests on one of my books.|
-|_Rationale_|This enables the user to select which borrower they want to give the book to rather than just picking one at random|
+|_Rationale_|_This enables the user to select which borrower they want to give the book to rather than just picking one at random_|
 
 |<a id="accepting"></a>[Accepting](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#accepting) |User Stories and the Rationale|
 | --- | --- |
 |**US 05.01.01**|As an owner, I want to accept a request on one of my books. (Any other requests are declined.)|
-|_Rationale_|For ease of use, this prevents the owner from needing to manually delete each request one by one while also allowing them to lend out the book.|
+|_Rationale_|_For ease of use, this prevents the owner from needing to manually delete each request one by one while also allowing them to lend out the book._|
 |**US 05.02.01**|As an owner, I want to decline a request on one of my books.|
-|_Rationale_|If for whatever reason the book is unavailable to lend out, the owner can notify the system that they cannot fulfill the request|
+|_Rationale_|_If for whatever reason the book is unavailable to lend out, the owner can notify the system that they cannot fulfill the request_|
 |**US 05.03.01**|As a borrower, I want to be notified of an accepted request.|
-|_Rationale_|For ease of use, we want to notify the borrower of an accept request so that they do not need to manually check every request to see if they are accepted|
+|_Rationale_|_For ease of use, we want to notify the borrower of an accept request so that they do not need to manually check every request to see if they are accepted_|
 |**US 05.04.01**|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|
-|_Rationale_|For ease of use, we want to show the borrower a list of accept requested so that they do not need to manually check every accepted book to collect their information|
+|_Rationale_|_For ease of use, we want to show the borrower a list of accept requested so that they do not need to manually check every accepted book to collect their information_|
 
 |<a id="borrowing"></a>[Borrowing](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#borrowing) |User Stories and the Rationale|
 | --- | --- |
 |**US 06.01.01**|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|
-|_Rationale_|Enables the system to collect all the information of the borrowed book without the owner needing to manually input it all, in addition as the ISBN code is unique there is no chance the book is mistaken for another|
+|_Rationale_|_Enables the system to collect all the information of the borrowed book without the owner needing to manually input it all, in addition as the ISBN code is unique there is no chance the book is mistaken for another_|
 |**US 06.02.01**|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|
-|_Rationale_|Enables the system to collect all the information of the borrowed book without the borrower needing to manually look it up, in addition as the ISBN code is unique there is no chance the book is mistaken for another|
+|_Rationale_|_Enables the system to collect all the information of the borrowed book without the borrower needing to manually look it up, in addition as the ISBN code is unique there is no chance the book is mistaken for another_|
 |**US 06.03.01**|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. |
-|_Rationale_|For ease of use, they list shows the borrower who they need to return the book to as well as what the book is about so that they need not manually look up the information. It also enables the borrower to determine which books are not theirs and thus need returned at some point|
+|_Rationale_|_For ease of use, they list shows the borrower who they need to return the book to as well as what the book is about so that they need not manually look up the information. It also enables the borrower to determine which books are not theirs and thus need returned at some point_|
 
 |<a id="returning"></a>[Returning](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#returning) |User Stories and the Rationale|
 | --- | --- |
 |**US 07.01.01**|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
-|_Rationale_|As the ISBN code is unique there is no chance the book is mistaken for another, in addition it prevents the borrower from needing to manually enter the information as the system can handle it based off of the ISBN code, thus making returning books easy and quick|
+|_Rationale_|_As the ISBN code is unique there is no chance the book is mistaken for another, in addition it prevents the borrower from needing to manually enter the information as the system can handle it based off of the ISBN code, thus making returning books easy and quick_|
 |**US 07.02.01**|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
-|_Rationale_|As the ISBN code is unique there is no chance the book is mistaken for another, it is also easy for the owner to scan the code rather than manually alter it status thus allowing for a fast and easy update of the book's status|
+|_Rationale_|_As the ISBN code is unique there is no chance the book is mistaken for another, it is also easy for the owner to scan the code rather than manually alter it status thus allowing for a fast and easy update of the book's status_|
 
 |<a id="photos"></a>[Photographs](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#photos) |User Stories and the Rationale|
 | --- | --- |
 |**US 08.01.01**|As an owner, I want to optionally attach a photograph to a book of mine.|
-|_Rationale_|This enables the owner and borrower to easily identify the book by looking at them|
+|_Rationale_|_This enables the owner and borrower to easily identify the book by looking at them_|
 |**US 08.02.01**|As an owner, I want to delete any attached photograph for a book of mine.|
-|_Rationale_|Enables the user to remove a misleading image or remove it if it is of bad quality|
+|_Rationale_|_Enables the user to remove a misleading image or remove it if it is of bad quality_|
 |**US 08.03.01**|As an owner or borrower, I want to view any attached photograph for a book.|
-|_Rationale_|A book's cover often provides insight into its content thus enabling the owner and borrower to gain a better understanding of its contents|
+|_Rationale_|_A book's cover often provides insight into its content thus enabling the owner and borrower to gain a better understanding of its contents_|
 
 |<a id="location"></a>[Location](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#location) |User Stories and the Rationale|
 | --- | --- |
 |**US 09.01.01**|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.|
-|_Rationale_|This enables the owner to easily signify to the borrower where they should meet up to exchange books without the need for a lengthy conversation.|
+|_Rationale_|_This enables the owner to easily signify to the borrower where they should meet up to exchange books without the need for a lengthy conversation._|
 |**US 09.02.01**|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|
-|_Rationale_|This enables the borrower to easily learn where they should meet up to exchange books without the need for a lengthy conversation.|
+|_Rationale_|_This enables the borrower to easily learn where they should meet up to exchange books without the need for a lengthy conversation._|
 
 <a id="wow"></a>[The WOW Factor](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#wow) |User Stories and the Rationale|
 | --- | --- |
