@@ -23,6 +23,11 @@ Book Status- A book can be in four possible states:
 * Accepted: The Owner has agreed to give the Borrower the book
 * Borrowed: The Borrower now possess the Owner's book
 
+Wow factor- This refers to the reviews present in the system. It has several functions including:
+* Add a review: which enables a Borrower to leave a rating and comment
+* Delete a review: which enables A Borrower to remove a previous review
+* View reviews: which allows a User to access a specific review
+* In addition a book possess an average rating collect from all reviews on that copy of the book
 
 <br>
 <br>
