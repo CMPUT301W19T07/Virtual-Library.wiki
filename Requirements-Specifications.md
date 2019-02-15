@@ -119,9 +119,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |Trigger|The borrower hits the "leave a review" button while viewing a book|
 |Precondition|The borrower needs an account|
 |Postcondition|A review of the book is created|
-|Basic Flow|1. Borrower enters a rating 
-2. Borrower leaves a comment 
-3. Borrower submits the comment|
+|Basic Flow|1. Borrower enters a rating  2. Borrower leaves a comment  3. Borrower submits the comment|
 |Alternative Flow|Borrower selects cancel and is returned to the books page|
 
 |Type|DESCRIPTION|
@@ -133,10 +131,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |Trigger|Borrower hits the selects a review|
 |Precondition|Borrower must have an account and have made a review on the book|
 |Postcondition|The review is removed|
-|Basic Flow|1. Borrower selects a book 
-2. Borrower finds a review they made 
-3. Borrower selects the review 
-4. Borrower hits the delete button|
+|Basic Flow|1. Borrower selects a book  2. Borrower finds a review they made  3. Borrower selects the review  4. Borrower hits the delete button|
 |Alternative Flow|Borrower selects cancel and is returned to the books page|
 
 |Type|DESCRIPTION|
@@ -148,6 +143,4 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |Trigger|A book is selected|
 |Precondition|The book must exist in the system already and the User has an account|
 |Postcondition|The User can see the reviews|
-|Basic Flow|1. User selects a book 
-2. User scrolls down the review list 
-3. User clicks on a review|
+|Basic Flow|1. User selects a book  2. User scrolls down the review list  3. User clicks on a review|
