@@ -107,3 +107,40 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |_Rationale_|_This allows the user to share their opinions about the book they read_|
 |**US 10.02.01**|_As an owner, I want to be able to see the list of reviews on my book_|
 |_Rationale_|_This enables the owner to determine if this is a book that people want to borrow and is worth keeping up_|
+|**US 10.01.03**|As a borrower, I want to be able to delete a comment and rating I left|
+|_Rationale_|_This allows the user to remove their opinion if they now disagree with it_|
+
+|Type|DESCRIPTION|
+| --- | --- |
+|ID|UC 10.1|
+|Name|Create a review|
+|Participating Actors|Borrower|
+|Goal|Leave a rating and comment on a book|
+|Trigger|The borrower hits the "leave a review" button while viewing a book|
+|Precondition|The borrower needs an account|
+|Postcondition|A review of the book is created|
+|Basic Flow|1. Borrower enters a rating 2. Borrower leaves a comment 3. Borrower submits the comment|
+|Alternative Flow|Borrower selects cancel and is returned to the books page|
+
+|Type|DESCRIPTION|
+| --- | --- |
+|ID|UC 10.2|
+|Name|Delete a review|
+|Participating Actors|Borrower|
+|Goal|Remove a previously made review|
+|Trigger|Borrower hits the selects a review|
+|Precondition|Borrower must have an account and have made a review on the book|
+|Postcondition|The review is removed|
+|Basic Flow|1. Borrower selects a book 2. Borrower finds a review they made 3. Borrower selects the review 4. Borrower hits the delete button|
+|Alternative Flow|Borrower selects cancel and is returned to the books page|
+
+|Type|DESCRIPTION|
+| --- | --- |
+|ID|10.3|
+|Name|View reviews|
+|Participating Actors|Borrower or Owner|
+|Goal|Look at all reviews on a book|
+|Trigger|A book is selected|
+|Precondition|The book must exist in the system already and the User has an account|
+|Postcondition|The User can see the reviews|
+|Basic Flow|1. User selects a book 2. User scrolls down the review list 3. User clicks on a review|
