@@ -14,25 +14,25 @@ User- an individual who is using the application. Each User has:
 * Contact Information
 * Address
 
-There are two types of Users:
+1. There are two types of Users:
 * Borrower- A user who is looking to get a book from someone else or posses a book someone else owns
 * Owner- A user who has a posses a book they own or has lent out a book they own
 
-Depending on if the user is a borrower or owner of the book they have different options, if the user is the owner of the book they can:
+2. Depending on if the user is a borrower or owner of the book they have different options, if the user is the owner of the book they can:
 * Edit the book's details
 * Add or delete a book's photo
 * Accept or reject requests to borrow the book
 * Select the book's pickup point
 * View reviews of the book 
 
-If the user is a borrower they can:
+3. If the user is a borrower they can:
 * View the book's detail
 * Send a request to borrow a book
 * View the books pickup point
 * Add, view, or delete a review for a book
 * Return a book
 
-Both types of users can search for books and users and edit the information on their account
+4. Both types of users can search for books and users and edit the information on their account
 
 Book- either refers to the physical book itself or the digital information stored in the system to represent it
 * Author: The individual who wrote the book
