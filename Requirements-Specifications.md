@@ -108,7 +108,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 | --- | --- |
 |**US 10.01.01**|As a borrower, I want to be able to leave a comment and rating on the book I borrowed|
 |_Rationale_|_This allows the user to share their opinions about the book they read_|
-|**US 10.02.01**|_As an owner, I want to be able to see the list of reviews on my book_|
+|**US 10.02.01**|As an owner, I want to be able to see the list of reviews on my book|
 |_Rationale_|_This enables the owner to determine if this is a book that people want to borrow and is worth keeping up_|
 |**US 10.01.03**|As a borrower, I want to be able to delete a comment and rating I left|
 |_Rationale_|_This allows the user to remove their opinion if they now disagree with it_|
