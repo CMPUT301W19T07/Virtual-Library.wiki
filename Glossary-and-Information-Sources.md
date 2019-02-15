@@ -1,12 +1,8 @@
-Our mobile application allows owners to record the books they have and loan them to borrowers.
-
-
-***
 ## Glossary
 
-The purpose of our app is to connect owners of books with people who want to borrow them. We based our UI off of a combination of Instagram, Facebook, and the kindle eshop in order to replicate a design that was user friendly and also informative.
+Our mobile application allows owners to record the books they have and loan them to borrowers. The purpose of our app is to connect owners of books with people who want to borrow them. We based our UI off of a combination of Instagram, Facebook, and the kindle e-shop in order to replicate a design that was user friendly and also informative.
 
-User- an individual who is using the application. Each User has:
+**User** - an individual who is using the application. Each User has:
 * A name
 * A username
 * An email
@@ -15,10 +11,10 @@ User- an individual who is using the application. Each User has:
 * Address
 
    There are two types of Users:
-   * Borrower- A user who is looking to get a book from someone else or posses a book someone else owns
-   * Owner- A user who has a posses a book they own or has lent out a book they own
+   * **[Borrower]()** - A user who is looking to get a book from someone else or posses a book someone else owns
+   * **[Owner]()** - A user who has a posses a book they own or has lent out a book they own
 
-   Depending on if the user is a borrower or owner of the book they have different options, if the user is the owner of the book they can:
+   Depending on if the user is a _borrower_ or _owner_ of the book they have different options, if the user is the owner of the book they can:
    * Edit the book's details
    * Add or delete a book's photo
    * Accept or reject requests to borrow the book
@@ -34,23 +30,23 @@ User- an individual who is using the application. Each User has:
 
    Both types of users can search for books and users and edit the information on their account
 
-Book- either refers to the physical book itself or the digital information stored in the system to represent it
+**Book** - either refers to the physical book itself or the digital information stored in the system to represent it
 * Author: The individual who wrote the book
 * Owner: The individual who owns the copy of this book
 * Status: the current condition of the book
 * Description: A summary of the books content
 * ISBN code: A unique 13 digit that is used to identify a specific edition of a book(but not reprints) used around the world.  
 
-Book Status- A book can be in four possible states:
-* Available: The book is currently in the owner's possession and can be borrowed 
-* Requested: The Borrower has informed the owner they wish to borrow the book
-* Accepted: The Owner has agreed to give the Borrower the book
-* Borrowed: The Borrower now possess the Owner's book
+**Book Status** - A book can be in four possible states:
+* _Available_: The book is currently in the owner's possession and can be borrowed 
+* _Requested_: The Borrower has informed the owner they wish to borrow the book
+* _Accepted_: The Owner has agreed to give the Borrower the book
+* _Borrowed_: The Borrower now possess the Owner's book
 
-Wow factor- This refers to the reviews present in the system. It has several functions including:
-* Add a review: which enables a Borrower to leave a rating and comment
-* Delete a review: which enables A Borrower to remove a previous review
-* View reviews: which allows a User to access a specific review
+**Wow factor** - This refers to the reviews present in the system. It has several functions including:
+* _Add a review_: which enables a Borrower to leave a rating and comment
+* _Delete a review_: which enables A Borrower to remove a previous review
+* _View reviews_: which allows a User to access a specific review
 * In addition a book possess an average rating collect from all reviews on that copy of the book
 
 <br>
