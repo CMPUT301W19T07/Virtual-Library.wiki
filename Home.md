@@ -17,5 +17,7 @@
 4. [Glossary and Information Sources](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Glossary-and-Information-Sources)
 ***
 ## Project Part 3
+1. [Object-Oriented Analysis and Design](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
+2. [Unit Testing](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Unit-Testing)
 ## Project Part 4
 ## Project Part 5
