@@ -18,9 +18,9 @@ _**Distribution of work for all parts of the project found below.**_
 
 <a id="3"></a>[Part 3]
 
-* All             -    Creation of the UML diagram(created together during a group meeting on the 22nd of February) 
+* All             -    Creation of the UML diagram(created during a meeting on the 22nd of February) 
 * Ronghui Shao    -    Creation of Request Processing test cases
-* Craig Miller    -    Creation of Login and Signup test cases and glossary feedback
+* Craig Miller    -    Creation of Login and Signup test cases and addressing glossary feedback
 * Kevin Nguyen    -    Creation of Searching test cases
 * Preston Ling    -    Creation of User Profile test cases and addressing UI and storyboard feedback
 * Tianxin Ma      -    Creation of Book database test cases
