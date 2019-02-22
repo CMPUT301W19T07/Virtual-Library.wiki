@@ -18,12 +18,13 @@ _**Distribution of work for all parts of the project found below.**_
 
 <a id="3"></a>[Part 3]
 
-* Ronghui Shao    -    
-* Craig Miller    -    
-* Kevin Nguyen    -    
-* Preston Ling    -    
-* Tianxin Ma      -    
-* Imtiaz Raqib    -    
+* All             -    Creation of the UML diagram(created together during a group meeting on the 22nd of Feburary) 
+* Ronghui Shao    -    Creation of Request Processing test cases
+* Craig Miller    -    Creation of Login and Signup test cases
+* Kevin Nguyen    -    Creation of Searching test cases
+* Preston Ling    -    Creation of User Profile test cases
+* Tianxin Ma      -    Creation of Book database test cases
+* Imtiaz Raqib    -    Creation of Book information test cases 
 
 <a id="4"></a>[Part 4]
 
