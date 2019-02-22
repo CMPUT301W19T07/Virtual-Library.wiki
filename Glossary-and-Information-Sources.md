@@ -43,6 +43,15 @@ Our mobile application allows owners to record the books they have and loan them
 * _Accepted_: The Owner has agreed to give the Borrower the book
 * _Borrowed_: The Borrower now possess the Owner's book
 
+**Requests** - A request for a book that contains the Borrower's info so that the owner can learn who they are lending it to. Includes:
+* Borrower's Username: The name of the Borrower's profile, not necessarily their real name
+* Borrower's Email: So that the Owner may contact the Borrower
+* Borrower's Address(if available): Enables the Owner to find Borrowers near their location so that they can set a location to pick it up that is close to both of them
+
+**Review** - The Borrower's opinion of a book, it is broken down into two parts:
+* Rating: A number out of 5 that determines how much they liked the book
+* Comment: A written comment based on what they thought of the book 
+
 **Wow factor** - This refers to the reviews present in the system. It has several functions including:
 * _Add a review_: which enables a Borrower to leave a rating and comment
 * _Delete a review_: which enables A Borrower to remove a previous review
