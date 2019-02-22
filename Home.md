@@ -8,6 +8,7 @@
 * Tianxin Ma      -    [tianxin3](https://github.com/tianxin3)
 * Imtiaz Raqib    -    [imtiazraqib](https://github.com/imtiazraqib)
 
+[Individual breakdown of work here](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Work-Breakdown)
 ***
 
 ## Project Part 2
