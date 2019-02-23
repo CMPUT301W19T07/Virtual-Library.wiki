@@ -59,6 +59,9 @@ Our mobile application allows owners to record the books they have and loan them
     * Owner's Book Profile: The Owner can see all information about the book present as well as a list of reviews and average rating. They can choose to either at all reviews or edit a the book's information from this page.
     * Borrower's Book Profile: The Borrower can see all information about the book present, The Owner's Address(if entered), and a list of reviews and average rating. The Borrower can choose to either look at the list of reviews, leave a review, or send the Owner a request to borrow the book.
 * Review List: The list of all reviews about a certain book. A User can select a review they have previously made and delete it. Otherwise, they can look at the rating and comment of each review in addition to seeing the Username of the User who made it.
+* Map View: An instance of Google Maps. Using this a pick up point can be selected (By the Owner) or viewed (By the Borrower).
+* Request View: A list of requests accessed by click on the requests button while viewing their own books. Each request shows the book that the Borrower wishes to borrow in addition to their Username, Email, and Address. The Owner can either decline a request of accept it. If accepted, all other requests for the same book are deleted.  
+* Scanner: This accesses the phone's camera so that the User may scan the ISBN code of a book. This is accessed by hitting the receive button while viewing the User's own books or return while viewing the list of borrowed books. Once a book is scanned the app will check the 13 digit code and then either return a book to the owner or confirm that a book has been picked up, depending on which button launched the app.
 
 **Review** - The Borrower's opinion of a book, it is broken down into two parts:
 * Rating: A number out of 5 that determines how much they liked the book
