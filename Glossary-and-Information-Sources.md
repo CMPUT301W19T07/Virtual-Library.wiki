@@ -48,6 +48,10 @@ Our mobile application allows owners to record the books they have and loan them
 * Borrower's Email: So that the Owner may contact the Borrower
 * Borrower's Address(if available): Enables the Owner to find Borrowers near their location so that they can set a location to pick it up that is close to both of them
 
+**User Views** - The app has many different user views which serve different purposes. The following is a breakdown of each's purpose. 
+* LogInView: Allows the User to enter a username and access an User's account if it exists. If not it can redirect them to the SignUpView.
+* SignUpView: Allows the User to create an account. Requires only the User's username, name, and email to create it. Hitting Signup will not automatically log them in but rather return them to LogInView if the information is correct. If the data is invalid (Non unique username or the email doesn't exist), it will inform the User of so but not do any further function. 
+
 **Review** - The Borrower's opinion of a book, it is broken down into two parts:
 * Rating: A number out of 5 that determines how much they liked the book
 * Comment: A written comment based on what they thought of the book 
