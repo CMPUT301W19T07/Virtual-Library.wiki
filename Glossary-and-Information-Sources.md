@@ -51,6 +51,8 @@ Our mobile application allows owners to record the books they have and loan them
 **User Views** - The app has many different user views which serve different purposes. The following is a breakdown of each's purpose. 
 * LogInView: Allows the User to enter a username and access an User's account if it exists. If not it can redirect them to the SignUpView.
 * SignUpView: Allows the User to create an account. Requires only the User's username, name, and email to create it. Hitting Signup will not automatically log them in but rather return them to LogInView if the information is correct. If the data is invalid (Non unique username or the email doesn't exist), it will inform the User of so but not do any further function. 
+* MainPage/HomePage: Allows the to view all the books they have in their possession. In addition it can also show only the list of books they have borrowed and a list of books they own. Clicking on a borrowed book opens up the ISBN scanner and clicking on a book they own allows them to edit it. The task bar found at the bottom of the screen can access different functions.    
+* Searching: By tapping on the magnifying glass, the User enters search mode where they can either search for books or Users. If the @ symbol is put at the start of the message it looks for users, if not present it will look for books. It will return a match if the words are found anyone in the Users/Books profile. 
 
 **Review** - The Borrower's opinion of a book, it is broken down into two parts:
 * Rating: A number out of 5 that determines how much they liked the book
