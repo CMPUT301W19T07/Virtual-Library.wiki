@@ -59,6 +59,7 @@ Our mobile application allows owners to record the books they have and loan them
     * Owner's Book Profile: The Owner can see all information about the book present as well as a list of reviews and average rating. They can choose to either at all reviews or edit a the book's information from this page.
     * Borrower's Book Profile: The Borrower can see all information about the book present, The Owner's Address(if entered), and a list of reviews and average rating. The Borrower can choose to either look at the list of reviews, leave a review, or send the Owner a request to borrow the book.
 * Review List: The list of all reviews about a certain book. A User can select a review they have previously made and delete it. Otherwise, they can look at the rating and comment of each review in addition to seeing the Username of the User who made it.
+
 **Review** - The Borrower's opinion of a book, it is broken down into two parts:
 * Rating: A number out of 5 that determines how much they liked the book
 * Comment: A written comment based on what they thought of the book 
