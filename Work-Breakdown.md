@@ -7,39 +7,49 @@ _**Distribution of work for all parts of the project found below.**_
 * **[Part 5](#5)**
 ***
 
-<a id="2"></a>[Part 2]
+## <a id="2"></a>[Part 2]()
 
-* Ronghui Shao    -    Creating release plan
-* Craig Miller    -    Creating rationales and creating glossary 
-* Kevin Nguyen    -    Creating release plan
-* Preston Ling    -    Creating UI and storyboard
-* Tianxin Ma      -    Creating release plan
-* Imtiaz Raqib    -    Creating UI and storyboard
 
-<a id="3"></a>[Part 3]
+|Member|Tasks|
+|---|---|
+|Ronghui Shao|<ul><li>Creating Release Plan</li><li>Breaking user stories for Release Planning</li><li>Discussion on Rationales for Requirement Specification</li>|
+|Craig Miller|<ul><li>Editing the rationales into Wiki</li><li>Discussion on Rationales for Requirement Specification</li><li>Creating Glossary for Wiki</li>|
+|Kevin Nguyen|<ul><li>Discussion on Rationales for Requirement Specification</li><li>Creating Release Plan</li><li>Breaking user stories for Release Planning</li>|
+|Preston Ling|<ul><li>Discussion on Rationales for Requirement Specification</li><li>UI Mockup</li><li>Storyboard Mockup</li>|
+|Tianxin Ma|<ul><li>Creating Release Plan</li><li>Breaking user stories for Release Planning</li><li>Discussion on Rationales for Requirement Specification</li>|
+|Imtiaz Raqib|<ul><li>Initialized Requirement Specification in Wiki</li><li>UI Mockup</li><li>Storyboard Mockup</li>|
 
-* All             -    Creation of rough draft for the UML diagram(created during a meeting during reading week, not found in the github)
-* Ronghui Shao    -    Creation of Request Processing test cases and GitHub formatting and merging
-* Craig Miller    -    Creation of Login and Signup test cases, Creation of the final UML diagram, and addressing glossary feedback
-* Kevin Nguyen    -    Creation of Searching test cases
-* Preston Ling    -    Creation of User Profile test cases and addressing UI and storyboard feedback
-* Tianxin Ma      -    Creation of Book database test cases and GitHub formatting and merging
-* Imtiaz Raqib    -    Creation of Book information test cases, GitHub formatting and merging, and addressing UI and storyboard feedback
 
-<a id="4"></a>[Part 4]
+## <a id="3"></a>[Part 3]()
 
-* Ronghui Shao    -    
-* Craig Miller    -    
-* Kevin Nguyen    -    
-* Preston Ling    -    
-* Tianxin Ma      -    
-* Imtiaz Raqib    -    
+|Member|Tasks|
+|---|---|
+|Everybody|Creation of rough draft for the UML diagram (created during a meeting during reading week, uploaded _DRAFT_ Google Team Drive)|
+|Ronghui Shao|<ul><li>Creation of Request Processing test cases</li><li>GitHub formatting and merging</li>|
+|Craig Miller|<ul><li>Creation of Login and Signup test cases</li><li>Creation of the final UML diagram</li><li>Addressing glossary feedback from TA</li>|
+|Kevin Nguyen|<ul><li>Creation of Searching test cases</li><li>Assist with major activity skeleton classes</li>|
+|Preston Ling|<ul><li>Creation of User Profile test cases</li><li>Addressing UI and storyboard Mockup feedback from TA</li>|
+|Tianxin Ma|<ul><li>Creation of Book database test cases</li><li>Creation of skeleton of major activity classes</li><li>GitHub formatting and merging</li>|
+|Imtiaz Raqib|<ul><li>Creation of Book information test cases</li><li>GitHub formatting and merging</li><li>Addressing UI and storyboard feedback from TA</li>|
 
-<a id="5"></a>[Part 5]
 
-* Ronghui Shao    -    
-* Craig Miller    -    
-* Kevin Nguyen    -    
-* Preston Ling    -    
-* Tianxin Ma      -    
-* Imtiaz Raqib    -    
+## <a id="4"></a>[Part 4]()
+|Member|Tasks|
+|---|---|
+|Ronghui Shao||
+|Craig Miller||
+|Kevin Nguyen||   
+|Preston Ling||    
+|Tianxin Ma||   
+|Imtiaz Raqib||    
+
+## <a id="5"></a>[Part 5]()
+
+|Member|Tasks|
+|---|---|
+|Ronghui Shao||
+|Craig Miller||
+|Kevin Nguyen||   
+|Preston Ling||    
+|Tianxin Ma||   
+|Imtiaz Raqib||    
