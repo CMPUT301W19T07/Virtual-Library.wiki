@@ -8,7 +8,7 @@
 * Tianxin Ma      -    [tianxin3](https://github.com/tianxin3)
 * Imtiaz Raqib    -    [imtiazraqib](https://github.com/imtiazraqib)
 
-[Individual breakdown of work here](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Work-Breakdown)
+_**[Click here to see the individual work breakdown](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Work-Breakdown)**_
 ***
 
 ## Project Part 2
@@ -21,5 +21,7 @@
 1. [Addressing TA Feedback](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/UI-and-Storyboard-Mockup)
 2. [Object-Oriented Analysis and Design](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
 3. [Unit Test Cases](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src/test/java/vl/team07/com/virtuallibrary)
+***
+
 ## Project Part 4
 ## Project Part 5
