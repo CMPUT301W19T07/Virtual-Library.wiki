@@ -18,7 +18,8 @@
 4. [Glossary and Information Sources](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Glossary-and-Information-Sources)
 ***
 ## Project Part 3
-1. [Object-Oriented Analysis and Design](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
-2. [Unit Testing](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Unit-Testing)
+1. [Addressing TA Feedback](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/UI-and-Storyboard-Mockup)
+2. [Object-Oriented Analysis and Design](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
+3. [Unit Test Cases](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src/test/java/vl/team07/com/virtuallibrary)
 ## Project Part 4
 ## Project Part 5
