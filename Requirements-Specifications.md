@@ -10,7 +10,10 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 * **[Returning](#returning)**
 * **[Location](#location)**
 * **[Photographs](#photos)**
-* **[Reviews](#wow)**
+* **[Reviews (WOW Factor)](#wow)**
+  * [Use Case 1](#ucr1)
+  * [Use Case 2](#ucr2)
+  * [Use Case 3](#ucr3)
 
 ***
 
@@ -101,46 +104,48 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |**US 09.02.01**|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|
 |_Rationale_|_This enables the borrower to easily learn where they should meet up to exchange books without the need for a lengthy conversation._|
 
-<a id="wow"></a>[Built in reviews (aka The WOW Factor)](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#wow) |User Stories and the Rationale|
+<a id="wow"></a>[Reviews](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#wow) |User Stories and the Rationale|
 | --- | --- |
 |**US 10.01.01**|As a borrower, I want to be able to leave a comment and rating on the book I borrowed|
 |_Rationale_|_This allows the user to share their opinions about the book they read_|
-|**US 10.02.01**|_As an owner, I want to be able to see the list of reviews on my book_|
+|**US 10.02.01**|As an owner, I want to be able to see the list of reviews on my book|
 |_Rationale_|_This enables the owner to determine if this is a book that people want to borrow and is worth keeping up_|
 |**US 10.01.03**|As a borrower, I want to be able to delete a comment and rating I left|
 |_Rationale_|_This allows the user to remove their opinion if they now disagree with it_|
 
+### Use Cases for the Reviews
+
 |Type|DESCRIPTION|
 | --- | --- |
-|ID|UC 10.1|
+|ID|<a id="ucr1"></a>[UC 10.1](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr1)|
 |Name|Create a review|
 |Participating Actors|Borrower|
 |Goal|Leave a rating and comment on a book|
 |Trigger|The borrower hits the "leave a review" button while viewing a book|
 |Precondition|The borrower needs an account|
 |Postcondition|A review of the book is created|
-|Basic Flow|1. Borrower enters a rating  2. Borrower leaves a comment  3. Borrower submits the comment|
+|Basic Flow|<ul><li>Borrower enters a rating</li><li>Borrower leaves a comment</li><li>Borrower submits the comment</li></ul>|
 |Alternative Flow|Borrower selects cancel and is returned to the books page|
 
 |Type|DESCRIPTION|
 | --- | --- |
-|ID|UC 10.2|
+|ID|<a id="ucr2"></a>[UC 10.2](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr2)|
 |Name|Delete a review|
 |Participating Actors|Borrower|
 |Goal|Remove a previously made review|
 |Trigger|Borrower hits the selects a review|
 |Precondition|Borrower must have an account and have made a review on the book|
 |Postcondition|The review is removed|
-|Basic Flow|1. Borrower selects a book  2. Borrower finds a review they made  3. Borrower selects the review  4. Borrower hits the delete button|
+|Basic Flow|<ul><li>Borrower selects a book</li><li>Borrower finds a review they made</li><li>Borrower selects the review</li><li>Borrower hits the delete button</li></ul>|
 |Alternative Flow|Borrower selects cancel and is returned to the books page|
 
 |Type|DESCRIPTION|
 | --- | --- |
-|ID|10.3|
+|ID|<a id="ucr3"></a>[UC 10.3](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3)|
 |Name|View reviews|
 |Participating Actors|Borrower or Owner|
 |Goal|Look at all reviews on a book|
 |Trigger|A book is selected|
 |Precondition|The book must exist in the system already and the User has an account|
 |Postcondition|The User can see the reviews|
-|Basic Flow|1. User selects a book  2. User scrolls down the review list  3. User clicks on a review|
+|Basic Flow|<ul><li>User selects a book</li><li>User scrolls down the review list</li><li>User clicks on a review</li>|
