@@ -24,4 +24,9 @@ _**[Click here to see the individual work breakdown](https://github.com/CMPUT301
 ***
 
 ## Project Part 4
+1. [Addressing TA Feedback]https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
+2. [Code base for Prototype](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src)
+3. [Code Documentation](file:///C:/Users/Imtiaz%20Raqib/Desktop/Ualberta/Wi2019/CMPUT301/Virtual-Library/doc/javadoc/index.html)
+4. [Test Cases](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src/androidTest/java/vl/team07/com/virtuallibrary)
+5. [Update on Release Planning]()
 ## Project Part 5
