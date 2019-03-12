@@ -9,4 +9,4 @@ _**[Click here to see the full version](https://github.com/CMPUT301W19T07/Virtua
 
 _**[Click here to see the full version](https://github.com/CMPUT301W19T07/Virtual-Library/blob/master/doc/VL%20UML.png)**_
 
-[[images/VL UML2.png]]
+[[images/virtualUMLpp4.png]]
