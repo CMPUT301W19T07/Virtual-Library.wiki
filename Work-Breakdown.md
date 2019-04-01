@@ -48,9 +48,9 @@ _**Distribution of work for all parts of the project found below.**_
 
 |Member|Tasks|
 |---|---|
-|Ronghui Shao||
-|Craig Miller||
-|Kevin Nguyen||   
-|Preston Ling||    
-|Tianxin Ma||   
-|Imtiaz Raqib||    
+|Ronghui Shao|<ul><li> Creating of Mapping functions</li><li> Creation of scanning functions</li>|
+|Craig Miller|<ul><li> Updating the UML</li><li>Addressing TA feedback</li><li> Creation of Javadoc</li>|
+|Kevin Nguyen|<ul><li>|   
+|Preston Ling|<ul><li>|    
+|Tianxin Ma|<ul><li>|   
+|Imtiaz Raqib|<ul><li>|    
