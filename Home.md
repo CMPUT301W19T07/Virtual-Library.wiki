@@ -31,3 +31,4 @@ _**[Click here to see the individual work breakdown](https://github.com/CMPUT301
 5. [Update on Release Planning](https://github.com/CMPUT301W19T07/Virtual-Library/blob/master/doc/ProjectTimeline/ProjectTimeline2.pdf)
     - In addition to this, we have also completed [UC 10.1](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr1) & [UC 10.3](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3)
 ## Project Part 5
+1. [Addressing TA Feedback](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
