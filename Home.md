@@ -8,7 +8,7 @@
 * Tianxin Ma      -    [tianxin3](https://github.com/tianxin3)
 * Imtiaz Raqib    -    [imtiazraqib](https://github.com/imtiazraqib)
 
-_**[Click here to see the individual work breakdown](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Work-Breakdown)**_
+_**[Click here to see the individual work breakdown](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Work-Breakdown)**_ || _**[Click here to see our Trello board](https://trello.com/b/aXcSpVsX/cmput-301-project)**_
 ***
 
 ## Project Part 2
