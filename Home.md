@@ -35,6 +35,6 @@ _**[Click here to see the individual work breakdown](https://github.com/CMPUT301
 2. [Code base for Prototype](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src)
 3. [Code Documentation](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/doc/javadoc)
 4. [Test Cases](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src/androidTest/java/vl/team07/com/virtuallibrary)
-5. [Update on Release Planning](https://github.com/CMPUT301W19T07/Virtual-Library/blob/master/doc/ProjectTimeline/ProjectTimeline2.pdf)
+5. [Update on Release Planning](https://github.com/CMPUT301W19T07/Virtual-Library/blob/master/doc/ProjectTimeline/ProjectTimeline3.pdf)
 6. [Reuse Statment](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Reuse-Statement)
 7. [Promotional Video](https://www.youtube.com/watch?v=N--x1tLAIts)
