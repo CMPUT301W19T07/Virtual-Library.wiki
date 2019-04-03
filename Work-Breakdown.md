@@ -53,4 +53,4 @@ _**Distribution of work for all parts of the project found below.**_
 |Kevin Nguyen|<ul><li>Worked on Search Functionality</li>|   
 |Preston Ling|<ul><li>Created Request functionality</li><li>Created Return functionality</li><li>Created Accepting functionality</li><li>Worked on DatabaseHandler for Book storage methods</li>|    
 |Tianxin Ma|<ul><li>Creation of ISBN Scanner</li><li>Integration of database with Google Books API</li><li>WOW Factors implemented using ISBN scanner</li>|   
-|Imtiaz Raqib|<ul><li>Worked on DatabaseHandler</li><li>Storage and Retrieval of Book and User Images</li><li>Implementation of Map Interface for location handling</li>|
+|Imtiaz Raqib|<ul><li>Worked on DatabaseHandler</li><li>Storage and Retrieval of Book and User Images</li><li>Implemented function to retrieve and store book covers from Google Books API</li><li>Implementation of Map Interface for location handling</li>|
