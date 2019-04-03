@@ -26,8 +26,16 @@ _**[Click here to see the individual work breakdown](https://github.com/CMPUT301
 ## Project Part 4
 1. [Addressing TA Feedback](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
 2. [Code base for Prototype](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src)
-3. [Code Documentation](https://cmput301w19t07.github.io/CMPUT301W19T07.github.io/)
+3. [Code Documentation](https://cmput301w19t07.github.io/)
 4. [Test Cases](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src/androidTest/java/vl/team07/com/virtuallibrary)
 5. [Update on Release Planning](https://github.com/CMPUT301W19T07/Virtual-Library/blob/master/doc/ProjectTimeline/ProjectTimeline2.pdf)
-    - In addition to this, we have also completed [UC 10.2](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr2) & [UC 10.3](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3)
+    - In addition to this, we have also completed [UC 10.1](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr1) & [UC 10.3](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3)
 ## Project Part 5
+1. [Addressing TA Feedback](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Object-Oriented-Analysis-and-Design)
+2. [Code base for Prototype](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src)
+3. [Code Documentation](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/doc/javadoc)
+4. [Test Cases](https://github.com/CMPUT301W19T07/Virtual-Library/tree/master/app/src/androidTest/java/vl/team07/com/virtuallibrary)
+5. [Update on Release Planning](https://github.com/CMPUT301W19T07/Virtual-Library/blob/master/doc/ProjectTimeline/ProjectTimeline3.pdf)
+    - In addition to this, we implemented new WOW Factors, [10.3](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3), [10.4](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr4), [10.5](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr5).
+6. [Reuse Statment](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Reuse-Statement)
+7. [Promotional Video](https://www.youtube.com/watch?v=N--x1tLAIts)

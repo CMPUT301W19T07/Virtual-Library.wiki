@@ -14,6 +14,8 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
   * [Use Case 1](#ucr1)
   * [Use Case 2](#ucr2)
   * [Use Case 3](#ucr3)
+  * [Use Case 4](#ucr4)
+  * [Use Case 5](#ucr5)
 
 ***
 
@@ -129,19 +131,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 
 |Type|DESCRIPTION|
 | --- | --- |
-|ID|<a id="ucr2"></a>[UC 10.2](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr2)|
-|Name|Delete a review|
-|Participating Actors|Borrower|
-|Goal|Remove a previously made review|
-|Trigger|Borrower hits the selects a review|
-|Precondition|Borrower must have an account and have made a review on the book|
-|Postcondition|The review is removed|
-|Basic Flow|<ul><li>Borrower selects a book</li><li>Borrower finds a review they made</li><li>Borrower selects the review</li><li>Borrower hits the delete button</li></ul>|
-|Alternative Flow|Borrower selects cancel and is returned to the books page|
-
-|Type|DESCRIPTION|
-| --- | --- |
-|ID|<a id="ucr3"></a>[UC 10.3](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3)|
+|ID|<a id="ucr2"></a>[UC 10.2](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3)|
 |Name|View reviews|
 |Participating Actors|Borrower or Owner|
 |Goal|Look at all reviews on a book|
@@ -149,3 +139,40 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |Precondition|The book must exist in the system already and the User has an account|
 |Postcondition|The User can see the reviews|
 |Basic Flow|<ul><li>User selects a book</li><li>User scrolls down the review list</li><li>User clicks on a review</li>|
+
+|Type|DESCRIPTION|
+| --- | --- |
+|ID|<a id="ucr3"></a>[UC 10.3](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr3)|
+|Name|Scan ISBN to load Information from FireBase|
+|Participating Actors|Borrower, Owner|
+|Goal|Scan the ISBN of a book already present in the firebase, to get a quick glance at the contents|
+|Trigger|Owner/Borrower hits on ISBN scanner button in the toolbar|
+|Precondition|Borrower/Owner must have an account|
+|Postcondition|A dialog box with the Book title, Author, ISBN, Description is shown|
+|Basic Flow|<ul><li>Borrower/Owner clicks on ISBN Scanner</li><li>Scan the bar-code of a desired book</li><li>A dialog box is shown with all the book details</li>|
+|Alternative Flow|Borrower/Owner hits back button and the ISBN scanner is closed|
+
+|Type|DESCRIPTION|
+| --- | --- |
+|ID|<a id="ucr4"></a>[UC 10.4](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr4)|
+|Name|Scan ISBN in the Search Activity for quick ISBN search|
+|Participating Actors|Borrower, Owner|
+|Goal|Scan the ISBN of any book and it takes the ISBN and places it in the search field|
+|Trigger|Owner/Borrower hits on ISBN scanner button in the toolbar|
+|Precondition|Borrower/Owner must have an account|
+|Postcondition|The ISBN is retrieved from the Google Book API and is placed in the search field|
+|Basic Flow|<ul><li>Borrower/Owner clicks on ISBN Scanner</li><li>Scan the bar-code of any desired book</li><li>The ISBN is placed on the search field associated with the book</li><li>Click on Search with terms button to perform the search</li>|
+|Alternative Flow|Borrower/Owner hits back button and the ISBN scanner is closed|
+
+|Type|DESCRIPTION|
+| --- | --- |
+|ID|<a id="ucr5"></a>[UC 10.5](https://github.com/CMPUT301W19T07/Virtual-Library/wiki/Requirements-Specifications#ucr5)|
+|Name|Scan ISBN Add Book Fragment to load all book details|
+|Participating Actors|Owner|
+|Goal|Scan the ISBN of any book and it takes the ISBN related to Google Book API and pre-loads all the necessary information to add the book.|
+|Trigger|Owner hits on ISBN scanner button in the toolbar|
+|Precondition|Owner must have an account|
+|Postcondition|The ISBN scanner retrieves Book title, author, ISBN, description and also picture to add a book|
+|Basic Flow|<ul><li>Owner clicks on ISBN Scanner</li><li>Scan the bar-code of any desired book</li><li>The book information is pre-loaded in all the fields</li><li>Click on Add Book to add the book to FireBase</li>|
+|Alternative Flow|Owner hits back button and the ISBN scanner is closed|
+
