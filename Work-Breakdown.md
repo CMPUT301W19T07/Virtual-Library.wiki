@@ -48,9 +48,9 @@ _**Distribution of work for all parts of the project found below.**_
 
 |Member|Tasks|
 |---|---|
-|Ronghui Shao|<ul><li>Creation of Javadoc</li><li>Bug Fixing</li>|
+|Ronghui Shao|<ul><li>Created Request functionality</li><li>Created Return functionality</li><li>Created Accepting functionality</li>|
 |Craig Miller|<ul><li>Updating the UML</li><li>Addressing TA feedback</li><li> Creation of Javadoc</li>|
-|Kevin Nguyen|<ul><li>Assisting in creating scanning functions</li><li>Bug Fixing</li>|   
-|Preston Ling|<ul><li>Updating the UI</li><li>Assisting in Mapping functions</li>|    
-|Tianxin Ma|<ul><li>Creating of Mapping functions</li><li>Creation of scanning functions</li>|   
-|Imtiaz Raqib|<ul><li>Finishing Firebase database</li><li>Implementation of images</li>|    
+|Kevin Nguyen|<ul><li>Worked on Search Functionality</li>|   
+|Preston Ling|<ul><li>Created Request functionality</li><li>Created Return functionality</li><li>Created Accepting functionality</li><li>Worked on DatabaseHandler for Book storage methods</li>|    
+|Tianxin Ma|<ul><li>Creation of ISBN Scanner</li><li>Integration of database with Google Books API</li><li>WOW Factors implemented using ISBN scanner</li>|   
+|Imtiaz Raqib|<ul><li>Worked on DatabaseHandler</li><li>Storage and Retrieval of Book and User Images</li><li>Implementation of Map Interface for location handling</li>|
